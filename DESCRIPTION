@@ -1,0 +1,10 @@
+Package: anomalyDQF
+Title: DQF based anomaly detection
+Version: 0.0.0.9000
+Authors@R: 
+    person("Gabe", "Chandler", , "gabriel.chandler@pomona.edu", role = c("aut", "cre"))
+Description: Graphical Anomaly Detection via the Depth Quantile Function
+License: `use_gpl3_license()` 
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2.9000
